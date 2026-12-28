@@ -9,22 +9,22 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@getbrevo/brevo": "^6.0.3",
-    "axios": "^1.20.0",
+    "@getbrevo/brevo": "^6.5.0",
+    "axios": "^1.23.0",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
     "crypto-js": "^4.2.0",
     "crypto.js": "^3.3.4",
-    "dotenv": "^16.6.1",
-    "express": "^4.18.2",
-    "express-rate-limit": "^8.6.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
     "jsonwebtoken": "^9.0.2",
-    "mongodb": "^7.5.0",
-    "mongoose": "^7.8.13",
-    "node-cron": "^4.6.0",
-    "resend": "^6.22.1",
-    "stripe": "^22.6.0",
-    "web-push": "^3.6.7"
+    "mongodb": "^8.0.0",
+    "mongoose": "^9.13.6",
+    "node-cron": "^4.6.2",
+    "resend": "^6.51.2",
+    "stripe": "^23.4.0",
+    "web-push": "^4.0.0"
   },
   "devDependencies": {
     "nodemon": "^3.0.2"
